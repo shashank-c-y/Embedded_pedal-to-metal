@@ -12,12 +12,7 @@ Connections:
 - USART1 TX PA9 -> Wokwi Serial Monitor RX
 - USART1 RX PA10 -> Wokwi Serial Monitor TX
 
-Important:
-Your current CubeMX code selects `ADC_CHANNEL_1`, which corresponds to PA1 on STM32C031.
-Therefore this Wokwi diagram uses PA1 rather than A0/PA0.
 
-The `wokwi.toml` assumes STM32CubeIDE generates:
-`Debug/adc.elf`
 
 If your ELF is in a different folder/name, edit that path in `wokwi.toml`.
 
